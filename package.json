@@ -8,7 +8,7 @@
     "start": "node server.js"
   },
   "author": "elhenro",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "express": "^4.17.0",
     "express-ws": "^4.0.0",
